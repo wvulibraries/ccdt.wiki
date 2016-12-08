@@ -1,1 +1,1 @@
-## Welcome to the Project Constituent Service Systems (CSS) Wiki
+## Welcome to the Constituent Service Systems (CSS) Wiki
