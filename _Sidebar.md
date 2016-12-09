@@ -1,3 +1,3 @@
-1. Getting Started
-  1. Local Install
-  1. Server Install
+1. [Getting Started](https://github.com/wvulibraries/rockefeller-css/wiki/Getting-Started)
+  1. [Local Install](https://github.com/wvulibraries/rockefeller-css/wiki/Getting-Started#local-install)
+  1. [Server Install](https://github.com/wvulibraries/rockefeller-css/wiki/Getting-Started#server-install)
