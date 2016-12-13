@@ -1,0 +1,1 @@
+The directory structure of the project is detailed here.
