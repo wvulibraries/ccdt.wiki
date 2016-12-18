@@ -1,5 +1,3 @@
-## Table of Contents 
-
 1. [Home](https://github.com/wvulibraries/rockefeller-css/wiki)
 1. [About]()
 1. [Acknowledgement]()
