@@ -2,7 +2,7 @@ Following are requirements for deploying this project both locally and productio
 
 ## Local Install
 
-1. **Virtual Environment:** We use `Vagrant` for developing this project. [Installation instructions](https://www.vagrantup.com/docs/installation/) for vagrant can be found [here](https://www.vagrantup.com/docs/installation/).
+1. **Virtual Environment:** `Vagrant` is a virtual development environment. [Installation instructions](https://www.vagrantup.com/docs/installation/) for vagrant can be found [here](https://www.vagrantup.com/docs/installation/).
 
 
 ## Server Install
