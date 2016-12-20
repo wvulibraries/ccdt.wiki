@@ -8,7 +8,7 @@ Following are requirements for deploying this project both locally and productio
 ## Server Install
 
 1. **Operating System:** Linux based server preferably `CentOS 7`. 
-1. ** Environment: ** Following are required packages and tools. However, you can use [bootstrap.sh](https://github.com/wvulibraries/rockefeller-css/blob/master/bootstrap.sh) included in the project to automate the installation:
+1. **Environment:** Following are required packages and tools. However, you can use [bootstrap.sh](https://github.com/wvulibraries/rockefeller-css/blob/master/bootstrap.sh) included in the project to automate the installation:
   1. Apache
   1. MySQL
   1. PHP >5.6
