@@ -4,6 +4,7 @@
 1. [About](https://github.com/wvulibraries/rockefeller-css/wiki/About)
 1. [Acknowledgements](https://github.com/wvulibraries/rockefeller-css/wiki/Acknowledgement)
 1. [Table of Contents](https://github.com/wvulibraries/rockefeller-css/wiki/Table-of-Contents)
+1. [Requirements](https://github.com/wvulibraries/rockefeller-css/wiki/Requirements)
 1. [Getting Started](https://github.com/wvulibraries/rockefeller-css/wiki/Getting-Started)
   1. [Local Install](https://github.com/wvulibraries/rockefeller-css/wiki/Getting-Started#local-install)
   1. [Server Install](https://github.com/wvulibraries/rockefeller-css/wiki/Getting-Started#server-install)
