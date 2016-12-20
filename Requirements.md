@@ -11,12 +11,13 @@ Following are requirements for deploying this project both locally and productio
 1. **Environment:** Following are required packages and tools. However, you can use [bootstrap.sh](https://github.com/wvulibraries/rockefeller-css/blob/master/bootstrap.sh) included in the project to automate the installation:
   1. Apache
   1. MySQL
-  1. PHP >5.6
-  1. OpenSSL PHP Extension
-  1. PDO PHP Extension
-  1. Mbstring PHP Extension
-  1. Tokenizer PHP Extension
-  1. XML PHP Extension
+  1. Laravel Framework
+    1. PHP >5.6
+    1. OpenSSL PHP Extension
+    1. PDO PHP Extension
+    1. Mbstring PHP Extension
+    1. Tokenizer PHP Extension
+    1. XML PHP Extension
   1. Node.js
   1. gulp-cli
   1. git
