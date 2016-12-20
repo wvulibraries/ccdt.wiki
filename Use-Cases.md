@@ -13,7 +13,16 @@ The two data types appearing in the flat files from our observation are `string`
 
 **size**
 
-Following the idea to keep it simple and stupid, we have provided three predefined sizes for each `data type`.   
+Following the idea to keep it simple and stupid, we have provided three predefined sizes for each `data type`. The translation for each size is presented here:
+
+| Data Type 	| Size    	| Translation                                         	|
+|-----------	|---------	|-----------------------------------------------------	|
+| Integer   	| Default 	| INTEGER equivalent for the database.                	|
+|           	| Medium  	| MEDIUMINT equivalent for the database.              	|
+|           	| Big     	| BIGINT equivalent for the database.                 	|
+| String    	| Default 	| VARCHAR equivalent column with size 30 characters.  	|
+|           	| Medium  	| VARCHAR equivalent column with size 50 characters.  	|
+|           	| Big     	| VARCHAR equivalent column with size 150 characters. 	|  
 
 ## Search
 
