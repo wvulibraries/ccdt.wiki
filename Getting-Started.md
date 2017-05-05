@@ -44,8 +44,10 @@ cd /var/www/html/project-css/
 # update the laravel dependencies 
 composer update
 
-# create environment file if it doesn't exist
+# create environment file if it doesn't exist and generate a key
 cp .env.example .env
+php artisan key:generate
+
 
 # update the following lines in .env file
 DB_DATABASE=css      
@@ -58,5 +60,7 @@ cd /vagrant/scripts/
 # run the automated script to complete the setup
 ./setup.sh 
 ```
+
+
 
 ## 2. Server Install
