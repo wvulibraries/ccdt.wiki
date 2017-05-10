@@ -38,22 +38,6 @@ Once the provisioning is finished, the environment will have all the necessary p
 # ssh into the development environment
 vagrant ssh
 
-# change directory to laravel root
-cd /var/www/html/project-css/
-
-# update the laravel dependencies 
-composer update
-
-# create environment file if it doesn't exist and generate a key
-cp .env.example .env
-php artisan key:generate
-
-
-# update the following lines in .env file
-DB_DATABASE=css      
-DB_USERNAME=mountaineer
-DB_PASSWORD=mountaineer
-
 # change directory into helper scripts directory
 cd /vagrant/scripts/
 
