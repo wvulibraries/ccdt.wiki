@@ -42,7 +42,7 @@ vagrant ssh
 cd /vagrant/scripts/
 
 # run the automated script to complete the setup
-./setup.sh 
+./setup-vagrant.sh 
 ```
 
 
