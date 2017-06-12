@@ -44,10 +44,10 @@ cd /vagrant/scripts/
 # run the automated script to complete the setup
 ./setup-vagrant.sh 
 ```
-
-
-
 ## 2. Server Install
+### 2.x Request Entity Too Large
+You may get a error message "Request Entity Too Large" if your flat file is larger than the default size of 8 Meg. To increase this open the /etc/php.ini and change the post_max_size = 8M set it to an amount larger than the file you are trying to import.
+
 ## 3. Creating Collections and Importing Flat files
 ### 3.x Flat File Storage
 Once uploaded the flat files are stored in the following location /vagrant/src/project-css/storage/app/flatfiles/
