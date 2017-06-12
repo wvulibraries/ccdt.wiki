@@ -49,3 +49,6 @@ cd /vagrant/scripts/
 
 ## 2. Server Install
 ## 3. Creating Collections and Importing Flat files
+### 3.x Flat File Storage
+Once uploaded the flat files are stored in the following location /vagrant/src/project-css/storage/app/flatfiles/
+under vagrant this folder gets mapped to /var/www/html/project-css/storage/app/flatfiles/
