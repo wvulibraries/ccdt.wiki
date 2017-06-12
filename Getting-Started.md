@@ -48,3 +48,4 @@ cd /vagrant/scripts/
 
 
 ## 2. Server Install
+## 3. Creating Collections and Importing Flat files
