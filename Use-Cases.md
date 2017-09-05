@@ -9,20 +9,23 @@ On successfully reaching this page, automatically imported the schema from the f
 
 **data type**
 
-The two data types appearing in the flat files from our observation are `string` and `integer`. For simplicity, the same two data types are provided at this point. As a general rule, any data type can be stored as `string`.
+The three data types appearing in the flat files from our observation are `string`, `text` and `integer`. For simplicity, the same two data types are provided at this point. As a general rule, any data type can be stored as `string` or `text`.
 
 **size**
 
 Following the idea to keep it simple and stupid, we have provided three predefined sizes for each `data type`. The Description for each size is outlined here:
 
-| Data Type 	| Size    	| Description                                         	|
-|-----------	|---------	|-----------------------------------------------------	|
-| Integer   	| Default 	| INTEGER equivalent for the database.                	|
-|           	| Medium  	| MEDIUMINT equivalent for the database.              	|
-|           	| Big     	| BIGINT equivalent for the database.                 	|
-| String    	| Default 	| VARCHAR equivalent column with size 30 characters.  	|
-|           	| Medium  	| VARCHAR equivalent column with size 50 characters.  	|
-|           	| Big     	| VARCHAR equivalent column with size 150 characters. 	|  
+| Data Type 	| Size    	| Description                                         	        |
+|-----------	|---------	|---------------------------------------------------------------	|
+| Integer   	| Default 	| INTEGER equivalent for the database.                	        |
+|           	| Medium  	| MEDIUMINT equivalent for the database.              	        |
+|           	| Big     	| BIGINT equivalent for the database.                 	        |
+| String    	| Default 	| VARCHAR equivalent column with size 30 characters.  	        |
+|           	| Medium  	| VARCHAR equivalent column with size 50 characters.  	        |
+|           	| Big     	| VARCHAR equivalent column with size 150 characters. 	        | 
+| Text    	| Default 	| TEXT equivalent column with size 65,535 characters.           |
+|           	| Medium  	| MEDIUMTEXT equivalent column with size 16,777,215 characters. |
+|           	| Big     	| LONGTEXT equivalent column with size 4,294,967,295 characters.|   
 
 ## Search
 
