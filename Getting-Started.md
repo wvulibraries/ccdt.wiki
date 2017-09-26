@@ -54,3 +54,7 @@ Once uploaded the flat files are stored in the following location /vagrant/src/p
 under vagrant this folder gets mapped to /var/www/html/project-css/storage/app/flatfiles/
 ### 3.x Database File Storage
 Files associated to a table need to be manually uploaded to /vagrant/src/project-css/storage/app/{tablename}. If there are subfolders they can be included in the folder as well along with the files.
+
+## 4.x Development Notes
+### 4.x Running PHPUnit
+To run phpunit tests make sure your in the /src/project-css folder and run vendor/bin/phpunit.
