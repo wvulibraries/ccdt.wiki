@@ -20,7 +20,7 @@ git clone https://github.com/wvulibraries/rockefeller-css.git
 
 ### 1.3 Start docker environment
 
-The [`docker-compose.yml`](https://github.com/wvulibraries/rockefeller-css/blob/master/docker-compose.yml) downloads or builds each individual container that is used in the project. Run the following to start the docker environment:
+The [`docker-compose.yml`](https://github.com/wvulibraries/rockefeller-css/blob/master/docker-compose.yml) describes each container that is needed for the application. Compose will download or build each individual container that is used in the project. Run the following to start:
 
 ```shell
 # Change directory to project root
