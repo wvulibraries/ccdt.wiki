@@ -1,7 +1,7 @@
 This page lists installation instructions for both local and server installation.
 
 ## 1. Local Install
-Want to give **Constituent Correspondence Data Tool** a quick run? or want to develop and test new features? Try installing locally using `vagrant`.
+Want to give **Constituent Correspondence Data Tool** a quick run? or want to develop and test new features? Try installing locally using `docker`.
 
 ### 1.1 Install requirements
 Following are the required tools to get started with the local installation:
