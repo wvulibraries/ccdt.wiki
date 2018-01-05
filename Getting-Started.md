@@ -32,7 +32,7 @@ docker-compose up
 
 ### 1.4 Setup the project
 
-Once the provisioning is finished, the environment will have all the necessary containers running. Run the following command should show you 4 containers. 
+Once the provisioning is finished, the environment will have all the necessary containers running. Run the following command it should show you 4 containers  (rockefellercss_web, rockefellercss_app, mysql, tika). 
 ```shell
 docker ps
 
