@@ -6,7 +6,7 @@ Want to give **Constituent Correspondence Data Tool** a quick run? or want to de
 ### 1.1 Install requirements
 Following are the required tools to get started with the local installation:
 
-1. **[vagrant](https://www.vagrantup.com/docs/installation/)**
+1. **[docker](https://www.docker.com/)**
 2. **[git](https://git-scm.com/downloads)**
 
 ### 1.2 Clone the repo 
@@ -18,31 +18,34 @@ Clone the repo using the following command:
 git clone https://github.com/wvulibraries/rockefeller-css.git
 ```
 
-### 1.3 Start vagrant environment
+### 1.3 Start docker environment
 
-The [`Vagrantfile`](https://github.com/wvulibraries/rockefeller-css/blob/master/Vagrantfile) downloads and provisions a development environment on top of `Centos 7.2` vagrant box. Run the following command to trigger the vagrant environment:
+The [`docker-compose.yml`](https://github.com/wvulibraries/rockefeller-css/blob/master/docker-compose.yml) downloads or builds each individual container that is used in the project. Run the following to trigger the start the docker environment:
 
 ```shell
 # Change directory to project root
 cd rockefeller-css
 
-# Start vagrant provisioning
-vagrant up
+# Start docker provisioning
+docker-compose up
 ```
 
 ### 1.4 Setup the project
 
-Once the provisioning is finished, the environment will have all the necessary packages including `apache`, `php`, `mysql`, etc. Run the following commands to setup necessary configuration, permissions and dependencies:
-
+Once the provisioning is finished, the environment will have all the necessary containers running. Run the following command should show you 4 containers. 
 ```shell
-# ssh into the development environment
-vagrant ssh
+docker ps
 
-# change directory into helper scripts directory
-cd /vagrant/scripts/
+Next change to the scripts directory
+# change directory into scripts directory
+cd /rockefeller-css/scripts/
 
 # run the automated script to complete the setup
-./setup-vagrant.sh 
+./setup-docker.sh 
+
+# start the job queue 
+./start-job-queue.sh
+ 
 ```
 ## 2. Server Install
 ### 2.x Request Entity Too Large
@@ -50,7 +53,7 @@ You may get a error message "Request Entity Too Large" if your flat file is larg
 
 ## 3. Creating Collections and Importing Flat files
 ### 3.x Flat File Storage
-Once uploaded the flat files are stored in the following location /vagrant/src/project-css/storage/app/flatfiles/
+Once uploaded the flat files are stored in the following location /rockefeller-css/src/project-css/storage/app/flatfiles/
 under vagrant this folder gets mapped to /var/www/html/project-css/storage/app/flatfiles/
 ### 3.x Database File Storage
 Files associated to a table need to be manually uploaded to /vagrant/src/project-css/storage/app/{tablename}. If there are subfolders they can be included in the folder as well along with the files.
