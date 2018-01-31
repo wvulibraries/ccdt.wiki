@@ -64,8 +64,7 @@ To run phpunit tests make sure your in the /src/project-css folder and run
 
 ```shell
 vendor/bin/phpunit
+```
  
 to get the coverage html (useful during development) run 
-
-```shell
 vendor/bin/phpunit --coverage-html=coverage
