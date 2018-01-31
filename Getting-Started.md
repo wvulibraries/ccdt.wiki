@@ -60,4 +60,5 @@ Files associated to a table need to be manually uploaded to /vagrant/src/project
 
 ## 4.x Development Notes
 ### 4.x Running PHPUnit
-To run phpunit tests make sure your in the /src/project-css folder and run vendor/bin/phpunit to get the coverage html (useful during development) run vendor/bin/phpunit --coverage-html=coverage.
+To run phpunit tests make sure your in the /src/project-css folder and run vendor/bin/phpunit to get the coverage html (useful during development) run 
+vendor/bin/phpunit --coverage-html=coverage.
