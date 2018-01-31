@@ -60,13 +60,14 @@ Files associated to a table need to be manually uploaded to /vagrant/src/project
 
 ## 4.x Development Notes
 ### 4.x Running PHPUnit
-To run phpunit tests make sure your in the /src/project-css folder and run
+run a interactive terminal in the rockefellercss_php docker container and then run phpunit. Example below
 
 ```shell
+docker exec -it rockefellercss_php /bin/bash
 vendor/bin/phpunit
 ```
  
-to get the coverage html (useful during development) run
+If you want to have a html report of the coverage test run the follwoing instead.
 ```shell 
 vendor/bin/phpunit --coverage-html=coverage
 ```
