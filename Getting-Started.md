@@ -74,7 +74,7 @@ vendor/bin/phpunit --coverage-html=coverage
 ## 5.x Production Notes
 ### 5.x Storage Folder Permissions
 
-If you need to move data storage folder to a new location in the parent VM:
+If wish to link the data storage folder to a location outside of the docker container (to a path on the parent VM):
 
 To make this work with the Laravel docker container (which is Ubuntu based) you have to set the folder permissions so they are owned by www-data and group www-data with directory mode 775 and file mode 664. The UID is 33 and the GID is 33 in the Laravel docker container. Depending on the host OS and web server versions you are using in the parent VM you will need to change its UID/GID to match (in /etc/passwd and /etc/group) and restart the Webserver or else it will not function correctly.
 
