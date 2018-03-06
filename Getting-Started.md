@@ -71,3 +71,37 @@ If you want to have a html report of the coverage test run the follwoing instead
 ```shell 
 vendor/bin/phpunit --coverage-html=coverage
 ```
+## 5.x Production Notes
+### 5.x Storage Folder Permissions
+
+Needed to move data storage folder to a new location in the parent VM.
+
+To make this work with the Laravel docker container (which is Ubuntu based) you have to set the folder permissions so they are owned by www-data and group www-data with directory mode 775 and file mode 664. The GID is 33 and the UID is 33 in the Laravel docker container. Depending on the host OS and web server versions you are using in the parent VM you will need to change its UID/GID to match (in /etc/passwd and /etc/group) and restart the Webserver or else it will not function correctly.
+
+The error message we saw that clued us in to this was (this is an approximation of what we saw):
+
+ErrorException: file_put_contents(/var/www/html/laravel-project/storage/framework/views/B6BETDiE1wtExOa5pXJJjPLFcLWXAzEyP6iTG8B6): failed to open stream: Permission denied in /var/www/html/laravel-project/vendor/laravel-project/framework/src/Illuminate/Filesystem/Filesystem.php:111
+
+If you get this error many forums on line solve it by doing:
+
+chmod -R 777 /path/to/storage/
+
+This is not a good idea from a security standpoint. If owned by the web server, the permissions for this folder can be:
+
+```shell
+chmod -R 755 /path/to/storage/
+```
+
+or we used:
+
+```shell
+chmod -R 775 /path/to/storage/   (with GID also set to web-server)
+```
+
+After you change the UID/GID of Apache or Nginx in /etc/passwd and /etc/group to match the default web-server UID/GID of your Laravel docker container then don't forget to do:
+
+```shell
+chmod -R nginx:nginx /path/to/storage.   (or substitute apache/httpd/www-data as appropriate)
+```
+
+If your parent/host VM is Ubuntu and you are using Apache with UID/GID 33/33 you won't need to change the UID/GID.
