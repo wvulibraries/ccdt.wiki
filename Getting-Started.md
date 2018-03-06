@@ -101,7 +101,7 @@ chmod -R 775 /path/to/storage/   (with GID also set to web-server)
 After you change the UID/GID of Apache or Nginx in /etc/passwd and /etc/group to match the default web-server UID/GID of your Laravel docker container then don't forget to do:
 
 ```shell
-chmod -R nginx:nginx /path/to/storage.   (or substitute apache/httpd/www-data as appropriate)
+chmod -R nginx:nginx /path/to/storage   (or substitute apache/httpd/www-data as appropriate)
 ```
 
 If your parent/host VM is Ubuntu and you are using Apache with UID/GID 33/33 you won't need to change the UID/GID.
