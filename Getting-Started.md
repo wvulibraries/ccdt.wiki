@@ -82,7 +82,7 @@ The error message we saw that clued us in to this was (this is an approximation 
 
 ErrorException: file_put_contents(/var/www/html/laravel-project/storage/framework/views/B6BETDiE1wtExOa5pXJJjPLFcLWXAzEyP6iTG8B6): failed to open stream: Permission denied in /var/www/html/laravel-project/vendor/laravel-project/framework/src/Illuminate/Filesystem/Filesystem.php:111
 
-If you get this error many forums on line solve it by doing:
+If you get this error many forums on line suggest solving this by doing:
 
 chmod -R 777 /path/to/storage/
 
