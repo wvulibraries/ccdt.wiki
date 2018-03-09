@@ -46,7 +46,7 @@ Next change to the scripts directory
 # change directory into scripts directory
 cd /rockefeller-css/scripts/
 
-# run the automated script to complete the setup
+# run the automated script to complete the setup. This is only required if you are not using an existing database.
 ./setup-docker.sh 
 
 # start the job queue 
