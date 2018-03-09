@@ -26,13 +26,13 @@ The [`docker-compose.yml`](https://github.com/wvulibraries/rockefeller-css/blob/
 # Change directory to project root
 cd rockefeller-css
 ```
-# Start docker provisioning
-If running the development setup start docker with the following
 ```shell
+# Start docker provisioning for development mode
 docker-compose -f docker-compose.dev.yml up
 ```
-If running in production use
+
 ```shell
+# Or Start docker provisioning for production mode
 docker-compose up
 ```
 
