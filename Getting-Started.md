@@ -59,7 +59,7 @@ You may get a error message "Request Entity Too Large" if your flat file is larg
 
 ## 3. Creating Collections and Importing Flat files
 ### 3.x Flat File Storage
-Once uploaded the flat files are stored in the following location /rockefeller-css/src/project-css/storage/app/flatfiles/
+Once uploaded the flat files are stored in the storage fold currently the path on this repo is /rockefeller-css/src/project-css/storage/app/flatfiles/
 under vagrant this folder gets mapped to /var/www/html/project-css/storage/app/flatfiles/
 ### 3.x Database File Storage
 Files associated to a table need to be manually uploaded to /vagrant/src/project-css/storage/app/{tablename}. If there are subfolders they can be included in the folder as well along with the files.
