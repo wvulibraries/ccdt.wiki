@@ -69,7 +69,7 @@ Files associated to a table need to be manually uploaded to /vagrant/src/project
 run a interactive terminal in the rockefellercss_php docker container and then run phpunit. Example below
 
 ```shell
-docker exec -it rockefellercss_php /bin/bash
+docker exec -it rockefeller-css_php /bin/bash
 vendor/bin/phpunit
 ```
  
