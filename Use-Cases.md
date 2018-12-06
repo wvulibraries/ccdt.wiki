@@ -1,10 +1,10 @@
 This page enlists the Use Cases of the CSS project.
 
-## 1. Flat File Import
+## Flat File Import
 
-### 1.1 Import/Select Flat File
+### Import/Select Flat File
 
-### 1.2 Schema Edit
+### Schema Edit
 On successfully reaching this page, automatically imported the schema from the flat file is shown. However, the user is given an option to edit `column names`, `data type` and `size`. Following are the conventions for `data type` and `size`:
 
 **data type**
