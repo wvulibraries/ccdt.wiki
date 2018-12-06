@@ -17,6 +17,10 @@ If you file is too large for the upload files can be manually be placed on the s
 
 To import these files use the `Select from directory` and you will be able to select files that already exist on the server.
 
+After selecting 'Import from Flat File' the options will be revealed here you can enter your table name, choose the Collection to add the table to and select the file you want to import.
+
+![Flat File Import choices](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/08-Import-Flat-File.png)
+
 ### Schema Edit
 On successfully reaching this page, automatically imported the schema from the flat file is shown. However, the user is given an option to edit `column names`, `data type` and `size`. Following are the conventions for `data type` and `size`:
 
