@@ -9,6 +9,7 @@
     1. [Local Install](https://github.com/wvulibraries/rockefeller-css/wiki/Getting-Started#local-install)
     1. [Server Install](https://github.com/wvulibraries/rockefeller-css/wiki/Getting-Started#server-install)
 1. [Use Cases](https://github.com/wvulibraries/rockefeller-css/wiki/Use-Cases)
+    1. [Creating Collections] (https://github.com/wvulibraries/rockefeller-css/wiki/Use-Cases#creating-collections)
     1. [Flat File Import](https://github.com/wvulibraries/rockefeller-css/wiki/Use-Cases#flat-file-import)
     1. [CMS File Import](https://github.com/wvulibraries/rockefeller-css/wiki/Use-Cases#cms-file-import)
     1. [Search](https://github.com/wvulibraries/rockefeller-css/wiki/Use-Cases#search)
