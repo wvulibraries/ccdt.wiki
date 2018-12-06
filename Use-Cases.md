@@ -15,9 +15,9 @@ If you file is too large for the upload files can be manually be placed on the s
 
     \src\project-css\storage\flatfiles
 
-To import these files use the `Select from directory` and you will be able to select files that already exist on the server.
+To import these files use the `Select from directory` and you will be able to select a file that already exist on the server.
 
-After selecting 'Import from Flat File' the options will be revealed here you can enter your table name, choose the Collection to add the table to and select the file you want to import.
+After selecting 'Import from Flat File' the options will be revealed here you can enter your table name, choose the Collection to add the table to and select the file you want to upload and import.
 
 ![Flat File Import choices](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/08-Import-Flat-File.png)
 
