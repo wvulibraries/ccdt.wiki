@@ -15,7 +15,7 @@ If you file is too large to be uploaded it can be manually be placed on the serv
 
     \src\project-css\storage\flatfiles
 
-To import these files use the `Select from directory` and you will be able to select a file that already exist on the server.
+To import these files (or previously uploaded files) use `Select from directory` and you will be able to choose from any of these files.
 
 After selecting 'Import from Flat File' the options will be revealed here you can enter your table name, choose the Collection to add the table to and select the file you want to upload and import.
 
@@ -47,7 +47,21 @@ Following the idea to keep it simple and stupid, we have provided three predefin
 |           	| Big     	| LONGTEXT equivalent column with size 4,294,967,295 characters.| 
 
 ## CMS File Import
+To Import CMS file(s) select Create Tables(s) from the Tables(s) menu. 
 
+![Create Tables from Table(s) screen](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/07-Create-Tables.png )
+
+
+
+If you file(s) are too large to be uploaded it can be manually be placed on the server in the following location.
+
+    \src\project-css\storage\flatfiles
+
+To import these files (or previously uploaded files) use `Select CMS Files from directory` and you will be able to choose from any (or multiple files) to import.
+
+After selecting 'Import from CMS Filees' the options will be revealed here you can enter your table name, choose the Collection to add the table to and select the file you want to upload and import.
+
+![Flat File Import choices](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/14-CMS-Import-Wizard.png)
 
 ## Search
 
