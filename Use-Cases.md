@@ -24,6 +24,8 @@ After selecting 'Import from Flat File' the options will be revealed here you ca
 ### Schema Edit
 On successfully reaching this page, automatically imported the schema from the flat file is shown. However, the user is given an option to edit `column names`, `data type` and `size`. Following are the conventions for `data type` and `size`:
 
+![Edit Schema](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/11-Edit-Schema.png)
+
 **data type**
 
 The three data types appearing in the flat files from our observation are `string`, `text` and `integer`. For simplicity, the same two data types are provided at this point. As a general rule, any data type can be stored as `string` or `text`.
