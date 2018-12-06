@@ -11,7 +11,7 @@ Then Select `Import from Flat File` this will allow you to upload the file to th
 
 ![Create Table Wizard](https://github.com/wvulibraries/rockefeller-css/blob/master/screen_caps/09-Create-Table-Wizard.png)
 
-If you file is too large for the upload files can be manually be placed on the server in the following location.
+If you file is too large to be uploaded it can be manually be placed on the server in the following location.
 
     \src\project-css\storage\flatfiles
 
