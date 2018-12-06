@@ -1,5 +1,18 @@
 This page enlists the Use Cases of the CSS project.
 
+## Creating Collections
+All tables that are imported need to belong to a collection. To Create a new collection select the Collection(s) option from the Dashboard.
+
+![dashboard](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/03-Dashboard.png)
+
+From the Collection(s) screeen you will see the following where you can create collection(s), Edit or Disable existing collections.
+
+![collections screen](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/04-Collection-Screen.png)
+
+To create a new collection click Create Collection(s) and a popup window will appear.
+
+![create collection](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/05-Create-Collection.png)
+
 ## Flat File Import
 
 ### Import/Select Flat File
