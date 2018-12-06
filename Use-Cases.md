@@ -27,8 +27,6 @@ Following the idea to keep it simple and stupid, we have provided three predefin
 |           	| Medium  	| MEDIUMTEXT equivalent column with size 16,777,215 characters. |
 |           	| Big     	| LONGTEXT equivalent column with size 4,294,967,295 characters.|   
 
-## 2. CMS File Import
-
 ## Search
 
 ## Access Control
