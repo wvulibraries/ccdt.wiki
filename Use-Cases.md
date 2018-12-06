@@ -78,7 +78,7 @@ from here you should see the list of queued jobs
 
 To view the failed job(s) click Admin from the menu bar then click `View Failed Job(s)`
 
-![jobs menu](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/17-Viewing-Failed-Imports.png)
+![jobs menu](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/17-View-Failed-Imports.png)
 
 From here you can manage the failed jobs.
 
