@@ -10,6 +10,7 @@
     1. [Server Install](https://github.com/wvulibraries/rockefeller-css/wiki/Getting-Started#server-install)
 1. [Use Cases](https://github.com/wvulibraries/rockefeller-css/wiki/Use-Cases)
     1. [Flat File Import](https://github.com/wvulibraries/rockefeller-css/wiki/Use-Cases#flat-file-import)
+    1. [CMS File Import](https://github.com/wvulibraries/rockefeller-css/wiki/Use-Cases#cms-file-import)
     1. [Search](https://github.com/wvulibraries/rockefeller-css/wiki/Use-Cases#search)
     1. [Access Control](https://github.com/wvulibraries/rockefeller-css/wiki/Use-Cases#access-control)
     1. [Analytics](https://github.com/wvulibraries/rockefeller-css/wiki/Use-Cases#analytics)
