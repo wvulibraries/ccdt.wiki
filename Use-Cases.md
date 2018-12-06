@@ -3,6 +3,7 @@ This page enlists the Use Cases of the CSS project.
 ## Flat File Import
 
 ### Import/Select Flat File
+![Create Table Wizard](https://github.com/wvulibraries/rockefeller-css/blob/master/screen_caps/07-Create-Table-Wizard.png)
 
 ### Schema Edit
 On successfully reaching this page, automatically imported the schema from the flat file is shown. However, the user is given an option to edit `column names`, `data type` and `size`. Following are the conventions for `data type` and `size`:
@@ -28,6 +29,7 @@ Following the idea to keep it simple and stupid, we have provided three predefin
 |           	| Big     	| LONGTEXT equivalent column with size 4,294,967,295 characters.| 
 
 ## CMS File Import
+
 
 ## Search
 
