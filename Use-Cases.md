@@ -13,6 +13,10 @@ To create a new collection click Create Collection(s) and a popup window will ap
 
 ![create collection](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/05-Create-Collection.png)
 
+Once the collection has been created it will be displayed on the Collection(s) page.
+
+![updated collections page](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/06-Collection-Screen-with-testing.png)
+
 ## Flat File Import
 
 ### Import/Select Flat File
