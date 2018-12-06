@@ -25,7 +25,9 @@ Following the idea to keep it simple and stupid, we have provided three predefin
 |           	| Big     	| VARCHAR equivalent column with size 150 characters. 	        | 
 | Text    	| Default 	| TEXT equivalent column with size 65,535 characters.           |
 |           	| Medium  	| MEDIUMTEXT equivalent column with size 16,777,215 characters. |
-|           	| Big     	| LONGTEXT equivalent column with size 4,294,967,295 characters.|   
+|           	| Big     	| LONGTEXT equivalent column with size 4,294,967,295 characters.| 
+
+## CMS File Import
 
 ## Search
 
