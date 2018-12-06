@@ -7,12 +7,15 @@ To Import a flat file select Create Tables(s) from the Tables(s) menu.
 
 ![Create Tables from Table(s) screen](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/07-Create-Tables.png )
 
-Then Select `Import from Flat File` if you need upload the file to the server else Select `Select from directory` and you will be able to select from files already uploaded to the server or files placed their by a admin.
-Note: Some files are too large to be uploaded through the web interface and need to be placed in the following location under your application
-
-  \src\project-css\storage\flatfiles
+Then Select `Import from Flat File` this will allow you to upload the file to the server.
 
 ![Create Table Wizard](https://github.com/wvulibraries/rockefeller-css/blob/master/screen_caps/09-Create-Table-Wizard.png)
+
+If you file is too large for the upload files can be manually be placed on the server in the following location.
+
+    \src\project-css\storage\flatfiles
+
+To import these files use the `Select from directory` and you will be able to select files that already exist on the server.
 
 ### Schema Edit
 On successfully reaching this page, automatically imported the schema from the flat file is shown. However, the user is given an option to edit `column names`, `data type` and `size`. Following are the conventions for `data type` and `size`:
