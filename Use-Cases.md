@@ -84,6 +84,15 @@ From here you can manage the failed jobs.
 
 ## Search
 
+To Search a table first select the table from the Table(s) menu by clicking on the icon that shows the
+number of records.
+
+![table select](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/18-Table-Select.png)
+
+After you select the table you should see a search bar.
+
+![table search](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/19-Table-Search.png)
+
 ## Access Control
 
 ## Analytics
