@@ -51,7 +51,7 @@ To Import CMS file(s) select Create Tables(s) from the Tables(s) menu.
 
 ![Create Tables from Table(s) screen](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/07-Create-Tables.png )
 
-If you file(s) are too large to be uploaded it can be manually be placed on the server in the following location.
+If your file(s) are too large to be uploaded it can be manually be placed on the server in the following location.
 
     \src\project-css\storage\flatfiles
 
