@@ -42,6 +42,8 @@ Once the provisioning is finished, the environment will have all the necessary c
 ```shell
 docker ps
 
+### 1.5 Edit the UserTableSeeder.php
+
 Prior to running the install scripts you may want to modify the following file
 
    /src/project-css/database/seeds/UserTableSeeder.php
