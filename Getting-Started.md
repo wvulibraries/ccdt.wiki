@@ -42,6 +42,12 @@ Once the provisioning is finished, the environment will have all the necessary c
 ```shell
 docker ps
 
+Prior to running the install scripts you may want to modify the following file
+
+   /src/project-css/database/seeds/UserTableSeeder.php
+
+Their are 2 default users admin@admin.com (the admin users) and test@test.com both with the password `testing`.
+
 Next change to the scripts directory
 # change directory into scripts directory
 cd /rockefeller-css/scripts/
