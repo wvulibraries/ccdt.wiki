@@ -112,4 +112,18 @@ After you select the table you should see a search bar.
 
 ## Access Control
 
+Default users are kept in 
+
+   /src/project-css/app/database/seeds/UserTableSeeder.php
+
+It is recommended that you do not use the default accounts in production. These should be changed prior to setting up the application.
+
+To add or change any users you first must be logged in as a Admin Then from the dashboard select `User(s)`
+
+![dashboard](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/03-Dashboard.png)
+
+This screen will allow you to Create New User(s), Restrict Access, Make Admin or Remove Admin privileges.
+
+![manage users](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/20-Manage-Users.png)
+
 ## Analytics
