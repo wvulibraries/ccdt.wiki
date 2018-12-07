@@ -22,6 +22,6 @@ Here are some thoughts on additional features that we would like to see in futur
 1. Elastic Search Integration (Optional ability to use elastic search instead of the current mysql full text search)
 1. Ability to modify the search index on an existing table.
 1. Integrate auto detection of field types in the flat file import.
-1. Allow users to choose between an advanced import which will allow users to have more control of field types.
+1. Allow users to choose select an advanced import which will allow users to have more control during the table import.
 1. Additional options on the Schema page that will allow selecting which fields to include in the search index.
 1. Allow users to rebuild the search index if they want to change which fields are included.
