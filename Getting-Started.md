@@ -41,6 +41,7 @@ docker-compose up
 Once the provisioning is finished, the environment will have all the necessary containers running. Run the following command it should show you 4 containers  (rockefellercss_web, rockefellercss_app, mysql, tika). 
 ```shell
 docker ps
+```
 
 ### 1.5 Edit the UserTableSeeder.php
 
