@@ -51,7 +51,7 @@ docker ps
 
 The [`UserTableSeeder.php`](https://github.com/wvulibraries/rockefeller-css/blob/master/src/project-css/database/seeds/UsersTableSeeder.php)
 
-    \src\project-css\database\seeds\UsersTableSeeder.php
+    /src/project-css/database/seeds/UsersTableSeeder.php
 
 Prior to running the install scripts you may want to modify the following file and add your accounts for use.
 
