@@ -127,3 +127,5 @@ This screen will allow you to Create New User(s), Restrict Access, Make Admin or
 ![manage users](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/20-Manage-Users.png)
 
 ## Analytics
+
+Planned for future releases.
