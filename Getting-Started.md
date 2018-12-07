@@ -27,7 +27,7 @@ The [`docker-compose.yml`](https://github.com/wvulibraries/rockefeller-css/blob/
 cd rockefeller-css
 ```
 
-The [`docker-compose.dev.yml`](https://github.com/wvulibraries/rockefeller-css/blob/master/docker-compose.dev.yml) The docker-compose dev version is virtually identical to the previous file but has the additional nginx web server so you do not need to configure and additional web-server.
+The [`docker-compose.dev.yml`](https://github.com/wvulibraries/rockefeller-css/blob/master/docker-compose.dev.yml)  is virtually identical to the previous file but has the additional nginx web server enabled so you do not need to configure and additional web-server. To access the site on your local system you will use localhost:8080 in your web browser.
 
 Run the following to start:
 ```shell
