@@ -45,22 +45,28 @@ docker ps
 
 ### 1.5 Edit the UserTableSeeder.php
 
-Prior to running the install scripts you may want to modify the following file
+Prior to running the install scripts you may want to modify the following file and add your accounts for use.
 
    /src/project-css/database/seeds/UserTableSeeder.php
 
 Their are 2 default users admin@admin.com (the admin users) and test@test.com both with the password `testing`.
 
+### 1.6 Running configuration scripts
 Next change to the scripts directory
 # change directory into scripts directory
+
+```shell
 cd /rockefeller-css/scripts/
+```
 
 # run the automated script to complete the setup. This is only required if you are not using an existing database.
+```shell
 ./setup-docker.sh 
+```
 
-# start the job queue 
+# start the job queue
+```shell 
 ./start-job-queue.sh
- 
 ```
 ## 2. Server Install
 ### 2.x Request Entity Too Large
