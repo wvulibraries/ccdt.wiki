@@ -19,5 +19,5 @@
     1. [Database Relations](https://github.com/wvulibraries/rockefeller-css/wiki/Development#database-relations)
     1. [Extending Views](https://github.com/wvulibraries/rockefeller-css/wiki/Development#extending-views)
     1. [Controller Methods](https://github.com/wvulibraries/rockefeller-css/wiki/Development#controller-methods)
-    1. [Feature Requests & Ideas](https://github.com/wvulibraries/rockefeller-css/wiki/Development#feature-requests-&-ideas)
+    1. [Additional Features](https://github.com/wvulibraries/rockefeller-css/wiki/Development#additional-features)
 1. [FAQ](https://github.com/wvulibraries/rockefeller-css/wiki/FAQ)
