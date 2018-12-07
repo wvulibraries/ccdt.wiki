@@ -49,13 +49,9 @@ docker ps
 
 ### 1.5 Edit the UserTableSeeder.php
 
-The [`UserTableSeeder.php`](https://github.com/wvulibraries/rockefeller-css/blob/master/src/project-css/database/seeds/UsersTableSeeder.php)
+The [`UserTableSeeder.php`](https://github.com/wvulibraries/rockefeller-css/blob/master/src/project-css/database/seeds/UsersTableSeeder.php) contains 2 default users admin@admin.com (the admin users) and test@test.com both with the password `testing`. Prior to running the install scripts you may want to modify the following file and add your accounts for use.
 
     /src/project-css/database/seeds/UsersTableSeeder.php
-
-Prior to running the install scripts you may want to modify the following file and add your accounts for use.
-
-Their are 2 default users admin@admin.com (the admin users) and test@test.com both with the password `testing`.
 
 ### 1.6 Running configuration scripts
 
