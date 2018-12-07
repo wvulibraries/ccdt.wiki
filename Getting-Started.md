@@ -58,24 +58,23 @@ Their are 2 default users admin@admin.com (the admin users) and test@test.com bo
 ### 1.6 Running configuration scripts
 
 Next change to the scripts directory
-# change directory into scripts directory
 ```shell
 cd /rockefeller-css/scripts/
 ```
 
-# run the automated script to complete the setup. This is only required if you are not using an existing database.
+Run the automated script to complete the setup. This is only required if you are not using an existing database.
 ```shell
 ./setup-docker.sh 
 ```
 
-# start the job queue
+Start the job queue (The job queue is a service that runs the table imports)
 ```shell 
 ./start-job-queue.sh
 ```
 
 ## 2. Server Install
 ### 2.x Request Entity Too Large
-You may get a error message "Request Entity Too Large" if your flat file is larger than the default size of 8 Meg. To increase this open the /etc/php.ini and change the post_max_size = 8M set it to an amount larger than the file you are trying to import.
+This was seen when we tested the application under Apache. If you get the error message "Request Entity Too Large" your flat file is larger than the default size of 8 Meg. To increase this open the /etc/php.ini and change the post_max_size = 8M set it to an amount larger than the file you are trying to import.
 
 ## 3. Creating Collections and Importing Flat files
 ### 3.x Flat File Storage
