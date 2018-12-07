@@ -26,6 +26,10 @@ The [`docker-compose.yml`](https://github.com/wvulibraries/rockefeller-css/blob/
 # Change directory to project root
 cd rockefeller-css
 ```
+
+The [`docker-compose.dev.yml`](https://github.com/wvulibraries/rockefeller-css/blob/master/docker-compose.dev.yml) The docker-compose dev version is virtually identical to the previous file but has the additional nginx web server so you do not need to configure and additional web-server.
+
+Run the following to start:
 ```shell
 # Start docker provisioning for development mode
 docker-compose -f docker-compose.dev.yml up
@@ -52,9 +56,9 @@ Prior to running the install scripts you may want to modify the following file a
 Their are 2 default users admin@admin.com (the admin users) and test@test.com both with the password `testing`.
 
 ### 1.6 Running configuration scripts
+
 Next change to the scripts directory
 # change directory into scripts directory
-
 ```shell
 cd /rockefeller-css/scripts/
 ```
@@ -68,6 +72,7 @@ cd /rockefeller-css/scripts/
 ```shell 
 ./start-job-queue.sh
 ```
+
 ## 2. Server Install
 ### 2.x Request Entity Too Large
 You may get a error message "Request Entity Too Large" if your flat file is larger than the default size of 8 Meg. To increase this open the /etc/php.ini and change the post_max_size = 8M set it to an amount larger than the file you are trying to import.
