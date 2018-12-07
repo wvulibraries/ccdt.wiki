@@ -59,10 +59,9 @@ You may get a error message "Request Entity Too Large" if your flat file is larg
 
 ## 3. Creating Collections and Importing Flat files
 ### 3.x Flat File Storage
-Once uploaded the flat files are stored in the storage fold currently the path on this repo is /rockefeller-css/src/project-css/storage/app/flatfiles/
-under vagrant this folder gets mapped to /var/www/html/project-css/storage/app/flatfiles/
+Once uploaded the flat files are stored in the storage fold currently the path on this repo is /src/project-css/storage/app/flatfiles/
 ### 3.x Database File Storage
-Files associated to a table need to be manually uploaded to /vagrant/src/project-css/storage/app/{tablename}. If there are subfolders they can be included in the folder as well along with the files.
+Files associated to a table that need to be manually uploaded should be placed /src/project-css/storage/app/{tablename}. This directory is automatically created during the import process. If there are sub-folders they can be included in the folder as well along with the files.
 
 ## 4.x Development Notes
 ### 4.x Running PHPUnit
@@ -73,7 +72,7 @@ docker exec -it rockefeller-css_php /bin/bash
 vendor/bin/phpunit
 ```
  
-If you want to have a html report of the coverage test run the follwoing instead.
+If you want to have a html report of the coverage test run the following instead.
 ```shell 
 vendor/bin/phpunit --coverage-html=coverage
 ```
