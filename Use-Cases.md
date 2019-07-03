@@ -5,7 +5,7 @@ All tables that are imported need to belong to a collection. To Create a new col
 
 ![dashboard](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/03-Dashboard.png)
 
-From the Collection(s) screeen you will see the following where you can create collection(s), Edit or Disable existing collections.
+From the Collection(s) screen you will see the following where you can create collection(s), Edit or Disable existing collections.
 
 ![collections screen](https://raw.githubusercontent.com/wvulibraries/rockefeller-css/master/screen_caps/04-Collection-Screen.png)
 
