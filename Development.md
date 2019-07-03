@@ -1,4 +1,4 @@
-Want to develop on top of the CSS project? You are at the right place.
+Want to develop on top of the CCDT project? You are at the right place.
 
 ## Database Relations
 
