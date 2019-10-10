@@ -26,9 +26,6 @@ The [`docker-compose.yml`](https://github.com/wvulibraries/rockefeller-css/blob/
 # Change directory to project root
 cd rockefeller-css
 ```
-
-The [`docker-compose.dev.yml`](https://github.com/wvulibraries/rockefeller-css/blob/master/docker-compose.dev.yml)  is virtually identical to the previous file but has the additional nginx web server enabled so you do not need to configure and additional web-server. To access the site on your local system you will use localhost:8080 in your web browser.
-
 Run the following to start:
 ```shell
 docker-compose up
@@ -58,6 +55,9 @@ Run the automated script to complete the setup. This is only required if you are
 ```shell
 ./setup-docker.sh 
 ```
+
+### 1.7 Accessing the Application
+To access the Application on your local system you will use localhost:9000 in your web browser.
 
 ## 2. Server Install
 ### 2.x Request Entity Too Large
