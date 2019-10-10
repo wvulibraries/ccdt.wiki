@@ -33,7 +33,7 @@ docker-compose up
 
 ### 1.4 Setup the project
 
-Once the provisioning is finished, the environment will have all the necessary containers running. Run the following command it should show you 4 containers  (rockefeller-css_php, rockefeller-css_database_1, tika_service). 
+Once the provisioning is finished, the environment will have all the necessary containers running. Run the following command it should show you 3 containers  (rockefeller-css_php, rockefeller-css_database_1, tika_service). 
 ```shell
 docker ps
 ```
@@ -45,15 +45,21 @@ The [`UserTableSeeder.php`](https://github.com/wvulibraries/rockefeller-css/blob
     /src/project-css/database/seeds/UsersTableSeeder.php
 
 ### 1.6 Running configuration scripts
+The following is only required if you are not using an existing database.
 
 Next change to the scripts directory
 ```shell
 cd /rockefeller-css/scripts/
 ```
 
-Run the automated script to complete the setup. This is only required if you are not using an existing database.
+To insert the users into the database run the following script. 
 ```shell
-./setup-docker.sh 
+./seed.sh 
+```
+
+Optionally if you wish to update the application during your setup you can run the update-provision-app.sh which will update the composer dependencies, generate a new laravel key and seed the database users. (Note: If you choose this option do not run the seed.sh script)
+```shell
+./update-provision-app.sh 
 ```
 
 ### 1.7 Accessing the Application
@@ -71,7 +77,7 @@ Files associated to a table that need to be manually uploaded should be placed /
 
 ## 4.x Development Notes
 ### 4.x Running PHPUnit
-run a interactive terminal in the rockefellercss_php docker container and then run phpunit. Example below
+run a interactive terminal in the rockefeller-css_php docker container and then run phpunit. Example below
 
 ```shell
 docker exec -it rockefeller-css_php /bin/bash
