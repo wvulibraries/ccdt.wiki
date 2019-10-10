@@ -31,18 +31,12 @@ The [`docker-compose.dev.yml`](https://github.com/wvulibraries/rockefeller-css/b
 
 Run the following to start:
 ```shell
-# Start docker provisioning for development mode
-docker-compose -f docker-compose.dev.yml up
-```
-
-```shell
-# Or Start docker provisioning for production mode
 docker-compose up
 ```
 
 ### 1.4 Setup the project
 
-Once the provisioning is finished, the environment will have all the necessary containers running. Run the following command it should show you 4 containers  (rockefellercss_web, rockefellercss_app, mysql, tika). 
+Once the provisioning is finished, the environment will have all the necessary containers running. Run the following command it should show you 4 containers  (rockefeller-css_php, rockefeller-css_database_1, tika_service). 
 ```shell
 docker ps
 ```
@@ -63,11 +57,6 @@ cd /rockefeller-css/scripts/
 Run the automated script to complete the setup. This is only required if you are not using an existing database.
 ```shell
 ./setup-docker.sh 
-```
-
-Start the job queue (The job queue is a service that runs the table imports)
-```shell 
-./start-job-queue.sh
 ```
 
 ## 2. Server Install
