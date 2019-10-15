@@ -31,9 +31,14 @@ Run the following to start:
 docker-compose up
 ```
 
+To try CCDT using the development version
+```shell
+docker-compose -f docker-compose.dev.yml up
+```
+
 ### 1.4 Setup the project
 
-Once the provisioning is finished, the environment will have all the necessary containers running. Run the following command it should show you 3 containers  (rockefeller-css_php, rockefeller-css_database_1, tika_service). 
+Once the provisioning is finished, the environment will have all the necessary containers running. If running in development mode the following command it should show you 3 containers (rockefeller-css_php, rockefeller-css_database_1, tika_service). 
 ```shell
 docker ps
 ```
