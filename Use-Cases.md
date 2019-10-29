@@ -1,4 +1,4 @@
-This page enlists the Use Cases of the CSS project.
+This page enlists the Use Cases of the CCDT project.
 
 ## Creating Collections
 All tables that are imported need to belong to a collection. To Create a new collection select the Collection(s) option from the Dashboard.
