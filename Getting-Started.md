@@ -26,14 +26,18 @@ The [`docker-compose.yml`](https://github.com/wvulibraries/rockefeller-css/blob/
 # Change directory to project root
 cd rockefeller-css
 ```
+To try CCDT using the development version 
+Run the following to start:
+```shell
+docker-compose -f docker-compose.dev.yml up
+```
+
+Optionally use the production setup which includes the nginx webserver. 
+Note: This will require you to setup your ssl certificates. See production notes.
+ 
 Run the following to start:
 ```shell
 docker-compose up
-```
-
-To try CCDT using the development version
-```shell
-docker-compose -f docker-compose.dev.yml up
 ```
 
 ### 1.4 Setup the project
@@ -81,6 +85,9 @@ Once uploaded the flat files are stored in the storage fold currently the path o
 Files associated to a table that need to be manually uploaded should be placed /src/project-css/storage/app/{tablename}. This directory is automatically created during the import process. If there are sub-folders they can be included in the folder as well along with the files.
 
 ## 4.x Development Notes
+### 4.x Accessing the Application
+to access the application in development use http://localhost:9000
+
 ### 4.x Running PHPUnit
 run a interactive terminal in the rockefeller-css_php docker container and then run phpunit. Example below
 
@@ -94,6 +101,13 @@ If you want to have a html report of the coverage test run the following instead
 vendor/bin/phpunit --coverage-html=coverage
 ```
 ## 5.x Production Notes
+### 5.x SSL Setup
+To use the production setup you will need to perform the following to setup your ssl certs.
+    01. Copy your certs to the serverConfiguration/certs folder
+    02. Edit serverConfiguration/deploy/prod.vhost.conf replace the following with you cert information
+        ssl_certificate /etc/certs/10225393_www.tracyamccormick.com.cert;
+        ssl_certificate_key /etc/certs/10225393_www.tracyamccormick.com.key;
+
 ### 5.x Storage Folder Permissions
 
 If wish to link the data storage folder to a location outside of the docker container (to a path on the parent VM):
