@@ -24,7 +24,7 @@ The [`docker-compose.yml`](https://github.com/wvulibraries/ccdt/blob/master/dock
 
 ```shell
 # Change directory to project root
-cd rockefeller-css
+cd ccdt
 ```
 To try CCDT using the development version 
 Run the following to start:
@@ -42,14 +42,14 @@ docker-compose up
 
 ### 1.4 Setup the project
 
-Once the provisioning is finished, the environment will have all the necessary containers running. If running in development mode the following command it should show you 3 containers (rockefeller-css_php, rockefeller-css_database_1, tika_service). 
+Once the provisioning is finished, the environment will have all the necessary containers running. If running in development mode the following command it should show you 3 containers (ccdt_php, ccdt_database_1, tika_service). 
 ```shell
 docker ps
 ```
 
 ### 1.5 Edit the UserTableSeeder.php
 
-The [`UserTableSeeder.php`](https://github.com/wvulibraries/rockefeller-css/blob/master/src/project-css/database/seeds/UsersTableSeeder.php) contains 2 default users admin@admin.com (the admin users) and test@test.com both with the password `testing`. Prior to running the install scripts you may want to modify the following file and add your accounts for use.
+The [`UserTableSeeder.php`](https://github.com/wvulibraries/ccdt/blob/master/src/project-css/database/seeds/UsersTableSeeder.php) contains 2 default users admin@admin.com (the admin users) and test@test.com both with the password `testing`. Prior to running the install scripts you may want to modify the following file and add your accounts for use.
 
     /src/project-css/database/seeds/UsersTableSeeder.php
 
@@ -58,7 +58,7 @@ The following is only required if you are not using an existing database.
 
 Next change to the scripts directory
 ```shell
-cd /rockefeller-css/scripts/
+cd /ccdt/scripts/
 ```
 
 To insert the users into the database run the following script. 
@@ -89,10 +89,10 @@ Files associated to a table that need to be manually uploaded should be placed /
 to access the application in development use http://localhost:9000
 
 ### 4.x Running PHPUnit
-run a interactive terminal in the rockefeller-css_php docker container and then run phpunit. Example below
+run a interactive terminal in the ccdt_php docker container and then run phpunit. Example below
 
 ```shell
-docker exec -it rockefeller-css_php /bin/bash
+docker exec -it ccdt_php /bin/bash
 vendor/bin/phpunit
 ```
  
